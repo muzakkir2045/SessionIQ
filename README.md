@@ -3,7 +3,7 @@
 > **Most people don't know which of their work habits actually make them productive.**
 > PPI tracks your work sessions and tells you — with data, not guesses.
 
-🔗 **[Live Demo](https://ppi-f69t.onrender.com)**
+🔗 **[Live Demo](https://sessioniq.onrender.com)**
 
 ---
 
